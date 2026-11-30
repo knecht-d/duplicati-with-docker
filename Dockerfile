@@ -1,5 +1,5 @@
-ARG DUPLICATI_VERSION=2.4.1.0-stable
-FROM duplicati/duplicati:${DUPLICATI_VERSION}@sha256:5df64d95abd79ddaa41897a6c234c956d6de03df767a1b8eb8c5baecf3162bbf
+ARG DUPLICATI_VERSION=2.4.1.2-stable
+FROM duplicati/duplicati:${DUPLICATI_VERSION}@sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937
 
 LABEL backup.keepRunning="true"
 
